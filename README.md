@@ -10,12 +10,12 @@ Sharing internet from your phone to your Mac? See current data transfer and usag
 **Download for macOS:** [DS-ByteControl.dmg](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl.dmg) · **for Windows:** [DS-ByteControl-Setup.exe](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl-Setup.exe) · [all files](https://github.com/dstudiolabs/ds-bytecontrol/releases)
 
 <p align="center">
-  <img src="docs/en-06-settings-general.png" width="54.3%" alt="DS ByteControl — settings: general" title="DS ByteControl — settings: general">
-  <img src="docs/en-01-onboarding-welcome.png" width="41.7%" alt="DS ByteControl — first-run setup: welcome" title="DS ByteControl — first-run setup: welcome">
+  <img src="docs/en-06-settings-general.png" width="49.1%" alt="DS ByteControl — settings: general" title="DS ByteControl — settings: general">
+  <img src="docs/en-01-onboarding-welcome.png" width="37.6%" alt="DS ByteControl — first-run setup: welcome" title="DS ByteControl — first-run setup: welcome">
 </p>
 <p align="center">
-  <img src="docs/en-03-panel-phone.png" width="23.1%" alt="DS ByteControl — menu bar panel (phone hotspot)" title="DS ByteControl — menu bar panel (phone hotspot)">
-  <img src="docs/en-05-panel-offline.png" width="24.3%" alt="DS ByteControl — menu bar panel (offline)" title="DS ByteControl — menu bar panel (offline)">
+  <img src="docs/en-03-panel-phone.png" width="19.6%" alt="DS ByteControl — menu bar panel (phone hotspot)" title="DS ByteControl — menu bar panel (phone hotspot)">
+  <img src="docs/en-05-panel-offline.png" width="20.7%" alt="DS ByteControl — menu bar panel (offline)" title="DS ByteControl — menu bar panel (offline)">
 </p>
 
 Running your Mac off a phone hotspot during power cuts or on the road? See how much data it downloads and uploads right now, today and this month. Updates and iCloud are counted too.
