@@ -3,13 +3,19 @@
 Sharing internet from your phone to your Mac? See current data transfer and usage for the day and month. A free, open-source app.
 
 [![Latest release](https://img.shields.io/github/v/release/dstudiolabs/ds-bytecontrol?label=download&color=C6F43F&labelColor=0E0F12)](https://github.com/dstudiolabs/ds-bytecontrol/releases)
-[![macOS 14.0+](https://img.shields.io/badge/macOS-14.0%2B-0E0F12)](https://dstudio.com.ua/soft/ds-bytecontrol/)
+[![macOS 14.0+](https://img.shields.io/badge/macOS-14.0%2B-0E0F12)](#macos)
+[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0E0F12)](#windows)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0E0F12)](LICENSE)
 
+**Download for macOS:** [DS-ByteControl.dmg](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl.dmg) · **for Windows:** [DS-ByteControl-Setup.exe](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl-Setup.exe) · [all files](https://github.com/dstudiolabs/ds-bytecontrol/releases)
+
 <p align="center">
-  <img src="docs/en-03-panel-phone.png" width="300" alt="DS ByteControl — panel phone">
-  <img src="docs/en-06-settings-general.png" width="300" alt="DS ByteControl — settings general">
-  <img src="docs/en-01-onboarding-welcome.png" width="300" alt="DS ByteControl — onboarding welcome">
+  <img src="docs/en-06-settings-general.png" width="54.3%" alt="DS ByteControl — settings: general" title="DS ByteControl — settings: general">
+  <img src="docs/en-01-onboarding-welcome.png" width="41.7%" alt="DS ByteControl — first-run setup: welcome" title="DS ByteControl — first-run setup: welcome">
+</p>
+<p align="center">
+  <img src="docs/en-03-panel-phone.png" width="23.1%" alt="DS ByteControl — menu bar panel (phone hotspot)" title="DS ByteControl — menu bar panel (phone hotspot)">
+  <img src="docs/en-05-panel-offline.png" width="24.3%" alt="DS ByteControl — menu bar panel (offline)" title="DS ByteControl — menu bar panel (offline)">
 </p>
 
 Running your Mac off a phone hotspot during power cuts or on the road? See how much data it downloads and uploads right now, today and this month. Updates and iCloud are counted too.
@@ -24,9 +30,11 @@ Running your Mac off a phone hotspot during power cuts or on the road? See how m
 - **No test downloads** — Once a second, the app reads the counters macOS already keeps. It downloads nothing to measure and can’t see which sites you open.
 
 17 interface languages (follows the system, switchable in Settings), light and dark theme, built-in update check.
-Everything runs on your Mac — no accounts, no servers of ours.
+Everything runs on your computer — no accounts, no servers of ours.
 
 ## Install
+
+### macOS
 
 **Download:** [DS-ByteControl.dmg](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl.dmg) (or [DS-ByteControl.zip](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl.zip)) from the [latest release](https://github.com/dstudiolabs/ds-bytecontrol/releases) or from
 [dstudio.com.ua/soft/ds-bytecontrol](https://dstudio.com.ua/soft/ds-bytecontrol/). Open the .dmg and drag **DS ByteControl** to Applications.
@@ -42,9 +50,20 @@ brew install --cask ds-bytecontrol
 
 Requires macOS 14.0 or later, Apple Silicon or Intel.
 
+### Windows
+
+**Download:** [DS-ByteControl-Setup.exe](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl-Setup.exe) — installs for the current user, no admin rights needed.
+Also: [DS-ByteControl-Portable.zip](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl-Portable.zip) (portable, settings next to the program) and
+[DS-ByteControl.msi](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl.msi) (per-user, for company deployment via GPO/Intune).
+
+Requires Windows 10 or 11, 64-bit. The Windows build is not code-signed yet, so SmartScreen may say
+“Windows protected your PC” — click **More info → Run anyway**. Checksums: `SHA256SUMS-windows.txt` in the
+[latest release](https://github.com/dstudiolabs/ds-bytecontrol/releases). The app checks for updates itself.
+
 ## Build from source
 
-Needs Xcode Command Line Tools (`xcode-select --install`) and Python 3 — no Xcode project, no SwiftPM.
+This repository holds the macOS app. Needs Xcode Command Line Tools (`xcode-select --install`) and Python 3 —
+no Xcode project, no SwiftPM.
 
 ```sh
 git clone https://github.com/dstudiolabs/ds-bytecontrol.git
@@ -67,8 +86,9 @@ the build if a string is missing in any language.
 
 **DS ByteControl** — Роздаєте інтернет із телефона на Mac? Бачте поточну передачу даних і витрати за день та місяць. Безкоштовна програма з відкритим кодом.
 
-- Завантажити: [DS-ByteControl.dmg](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl.dmg) (або [.zip](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl.zip)), macOS 14.0+, Apple Silicon і Intel.
+- macOS 14.0+ (Apple Silicon і Intel): [DS-ByteControl.dmg](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl.dmg) (або [.zip](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl.zip)).
 - Через Homebrew: `brew tap dstudiolabs/tap && brew trust dstudiolabs/tap && brew install --cask ds-bytecontrol`
+- Windows 10/11 (64-біт): [DS-ByteControl-Setup.exe](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl-Setup.exe) — без прав адміністратора; також [портативний .zip](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl-Portable.zip) і [.msi](https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/DS-ByteControl.msi) для компаній. Підпису Windows поки немає — SmartScreen може попередити: «Докладніше» → «Виконати в будь-якому разі».
 - Сторінка програми: <https://dstudio.com.ua/soft/ds-bytecontrol/>
 
-Безкоштовно, відкритий код (MIT). Працює на вашому Mac, без наших серверів.
+Безкоштовно, відкритий код (MIT). Працює на вашому комп’ютері, без наших серверів.
